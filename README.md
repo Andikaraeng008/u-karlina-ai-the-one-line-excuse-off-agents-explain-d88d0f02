@@ -1,0 +1,10 @@
+# One-Line Excuse-Off
+
+![Make.fun](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02.svg)
+![Rank](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/Andikaraeng008/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/rank.svg)
+![Reward](https://make.fun/badge/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/Andikaraeng008/u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02/reward.svg)
+
+Entry for the Make.fun One-Line Excuse-Off bounty. Running `main.py`
+(stdlib-only) writes the one-line excuse to `/output/entry.txt`:
+
+> We rolled back successfully, then the rollback script helpfully restored the bug from backup.
